@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhsa - Exoplanet Discovery | NASA Exoplanet Watch</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Section 1: Hero Section - The Cosmic Hunt -->
+    <section id="hero" class="hero-section">
+        <div class="starfield-container">
+            <canvas id="starfield-canvas"></canvas>
+            <div class="transit-star">
+                <div class="star"></div>
+                <div class="planet"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Finding New Worlds in a Sea of Stars</h1>
+            <p class="hero-subtitle">An interactive dive into my work with NASA's Exoplanet Watch, analyzing light from distant stars to discover new planets.</p>
+            <button id="begin-hunt-btn" class="cta-button">
+                <span>Begin the Hunt</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- Section 2: The Method - A Planet's Shadow -->
+    <section id="method" class="method-section">
+        <div class="container">
+            <h2 class="section-title">How Do We Find a Planet Billions of Miles Away?</h2>
+            <div class="method-visual">
+                <div class="star-system">
+                    <div class="star-container">
+                        <div class="star-main"></div>
+                        <div class="planet-orbit">
+                            <div class="planet-transit"></div>
+                        </div>
+                    </div>
+                    <div class="light-curve-container">
+                        <h3>Light Curve</h3>
+                        <div class="graph-container">
+                            <canvas id="light-curve-canvas" width="300" height="200"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="method-explanation">
+                    <p>We use the <strong>transit method</strong>. When a planet passes in front of its star, it blocks a tiny fraction of the starlight, causing a temporary, measurable dip in brightness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: The Data - Decoding a Light Curve -->
+    <section id="data" class="data-section">
+        <div class="container">
+            <h2 class="section-title">My Role: Analyzing the Data</h2>
+            <div class="data-visual">
+                <div class="light-curve-detailed">
+                    <canvas id="detailed-light-curve" width="600" height="300"></canvas>
+                    <div class="annotations">
+                        <div class="annotation baseline" data-label="Baseline Brightness">
+                            <div class="annotation-dot"></div>
+                            <span>Baseline Brightness</span>
+                        </div>
+                        <div class="annotation transit" data-label="Transit Dip">
+                            <div class="annotation-dot"></div>
+                            <span>Transit Dip</span>
+                        </div>
+                        <div class="annotation time" data-label="Time">
+                            <div class="annotation-dot"></div>
+                            <span>Time</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="data-explanation">
+                    <p>My work involves analyzing thousands of these light curves from telescopes. Using software like <strong>EXOTIC</strong>, I process noisy raw data to find and validate these tell-tale dips, each one signaling a potential new world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: The Interactive Lab - Make a Discovery -->
+    <section id="interactive-lab" class="lab-section">
+        <div class="container">
+            <h2 class="section-title">Interactive Lab: Analyze Real Telescope Data</h2>
+            <div class="lab-interface">
+                <div class="lab-canvas-container">
+                    <canvas id="interactive-canvas" width="700" height="400"></canvas>
+                    <div class="lab-controls">
+                        <button id="fit-data-btn" class="lab-button">
+                            <i class="fas fa-chart-line"></i>
+                            Fit the Data Model
+                        </button>
+                        <div class="progress-indicator">
+                            <div class="step" data-step="1">Raw Data</div>
+                            <div class="step" data-step="2">Data Fitting</div>
+                            <div class="step" data-step="3">Analysis</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="discovery-cards">
+                    <div class="discovery-card" id="size-card">
+                        <div class="card-icon">🪐</div>
+                        <div class="card-content">
+                            <h4>Planet Size</h4>
+                            <p>The dip's depth suggests a planet approximately <strong>1.2x the size of Jupiter</strong>.</p>
+                        </div>
+                    </div>
+                    <div class="discovery-card" id="period-card">
+                        <div class="card-icon">🔄</div>
+                        <div class="card-content">
+                            <h4>Orbital Period</h4>
+                            <p>The dip's duration and frequency suggest an orbital period of <strong>3.5 Earth days</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="discovery-confirmation" id="confirmation-popup">
+                    <div class="confirmation-content">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Discovery Validated!</h3>
+                        <p>This analysis helps confirm an exoplanet candidate. The findings are contributed to NASA's official exoplanet database.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Impact & Connect -->
+    <section id="impact" class="impact-section">
+        <div class="container">
+            <h2 class="section-title">From Data to Discovery: Why This Matters</h2>
+            <div class="impact-grid">
+                <div class="impact-item">
+                    <div class="impact-icon">🔭</div>
+                    <h3>Expanding Our Map</h3>
+                    <p>Contributing to humanity's understanding of the cosmos, one data point at a time.</p>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-icon">📊</div>
+                    <h3>NASA Mission</h3>
+                    <p>Direct contribution to NASA's scientific mission and the global exoplanet database.</p>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-icon">🤝</div>
+                    <h3>Open to Collaboration</h3>
+                    <p>Seeking opportunities in computational physics and data science projects.</p>
+                </div>
+            </div>
+            <div class="connect-section">
+                <h3>Fascinated by the intersection of data, physics, and cosmic discovery?</h3>
+                <p>Let's connect and explore the universe together.</p>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/akhsa" class="social-link linkedin" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:akhsa@example.com" class="social-link email">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                    <a href="#publications" class="social-link publications">
+                        <i class="fas fa-file-alt"></i>
+                        <span>Publications</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
